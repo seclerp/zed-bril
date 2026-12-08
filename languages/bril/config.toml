@@ -1,0 +1,4 @@
+name = "Bril"
+grammar = "bril"
+path_suffixes = ["bril"]
+line_comments = ["# "]

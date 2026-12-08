@@ -1,0 +1,15 @@
+id = "bril"
+name = "Bril"
+version = "0.1.0"
+schema_version = 1
+authors = ["Andrii Rublov <seclerp.dev@gmail.com>"]
+description = "A language support for the Big Red Intermediate Language (Bril) from the Cornell's CS6120 course"
+repository = "https://github.com/seclerp/zed-bril"
+
+[grammars.bril]
+repository = "https://github.com/seclerp/tree-sitter-bril"
+rev = "d237e2ff840b010ce0d1fcab8538d32e100f388d"
+
+[language_servers.bril-lsp]
+name = "Bril Language Server"
+languages = ["Bril"]
